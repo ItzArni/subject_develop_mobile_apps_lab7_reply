@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.5.0" type="partial_results">
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.example.reply.MainActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <entry
+            name="model"
+            string="dimen[drawer_width(U),drawer_padding_header(U),drawer_padding_content(U),profile_image_padding(U),profile_image_size(U),reply_logo_size(U),email_list_item_inner_padding(U),email_list_item_vertical_spacing(U),email_list_item_header_subject_spacing(U),email_list_item_subject_body_spacing(U),email_header_profile_size(U),email_header_content_padding_horizontal(U),email_header_content_padding_vertical(U),email_list_only_horizontal_padding(U),topbar_logo_size(U),topbar_logo_padding_start(U),topbar_profile_image_size(U),topbar_profile_image_padding_end(U),topbar_padding_vertical(U),detail_card_outer_padding_horizontal(U),detail_subject_padding_end(U),detail_card_inner_padding(U),detail_content_padding_top(U),detail_expanded_subject_body_spacing(U),detail_button_bar_padding_vertical(U),detail_button_bar_item_spacing(U),detail_action_button_padding_vertical(U),detail_topbar_padding_bottom(U),detail_topbar_back_button_padding_horizontal(U)],drawable[avatar_0(U),avatar_1(U),avatar_2(U),avatar_3(U),avatar_4(U),avatar_5(U),avatar_6(U),avatar_7(U),avatar_8(U),avatar_express(U),ic_launcher_background(U),ic_launcher_foreground(U),ic_launcher_foreground_1(R),logo(U)],mipmap[ic_launcher(U),ic_launcher_round(U)],string[app_name(U),navigation_drawer(U),navigation_rail(U),navigation_bottom(U),navigation_back(U),details_screen(U),tab_inbox(U),tab_sent(U),tab_drafts(U),tab_spam(U),logo(U),profile(U),reply(U),reply_all(U),continue_composing(U),delete(U),move_to_inbox(U),account_4_first_name(U),account_4_last_name(U),account_4_email(U),account_5_first_name(U),account_5_last_name(U),account_5_email(U),account_6_first_name(U),account_6_last_name(U),account_6_email(U),account_7_first_name(U),account_7_last_name(U),account_7_email(U),account_8_first_name(U),account_8_last_name(U),account_8_email(U),account_9_first_name(U),account_9_last_name(U),account_9_email(U),account_10_first_name(U),account_10_last_name(U),account_10_email(U),account_11_first_name(U),account_11_last_name(U),account_11_email(U),account_12_first_name(U),account_12_last_name(U),account_12_email(U),account_13_first_name(U),account_13_last_name(U),account_13_email(U),email_0_subject(U),email_0_body(U),email_0_time(U),email_1_subject(U),email_1_body(U),email_1_time(U),email_2_subject(U),email_2_body(U),email_2_time(U),email_3_subject(U),email_3_body(U),email_3_time(U),email_4_subject(U),email_4_body(U),email_4_time(U),email_5_subject(U),email_5_body(U),email_5_time(U),email_6_subject(U),email_6_body(U),email_6_time(U),email_7_subject(U),email_7_body(U),email_7_time(U),email_8_subject(U),email_8_body(U),email_8_time(U),email_9_subject(U),email_9_body(U),email_9_time(U),email_10_subject(U),email_10_body(U),email_10_time(U),email_11_subject(U),email_11_body(U),email_11_time(U)],style[Theme_Reply(U)],xml[data_extraction_rules(U),backup_rules(U)];28^29,2b^27^28,2c^27^28;;;"/>
+    </map>
+
+</incidents>

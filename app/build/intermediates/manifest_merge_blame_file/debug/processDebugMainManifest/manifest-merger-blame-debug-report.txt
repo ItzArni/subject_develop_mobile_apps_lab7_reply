@@ -1,0 +1,174 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<!--
+3  ~ Copyright (C) 2023 The Android Open Source Project
+4  ~
+5  ~ Licensed under the Apache License, Version 2.0 (the "License");
+6  ~ you may not use this file except in compliance with the License.
+7  ~ You may obtain a copy of the License at
+8  ~
+9  ~     https://www.apache.org/licenses/LICENSE-2.0
+10  ~
+11  ~ Unless required by applicable law or agreed to in writing, software
+12  ~ distributed under the License is distributed on an "AS IS" BASIS,
+13  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+14  ~ See the License for the specific language governing permissions and
+15  ~ limitations under the License.
+16-->
+17<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+18    package="ru.kemsu.mobile.lab7.reply"
+19    android:versionCode="1"
+20    android:versionName="1.0" >
+21
+22    <uses-sdk
+23        android:minSdkVersion="24"
+24        android:targetSdkVersion="36" />
+25
+26    <permission
+26-->[androidx.core:core:1.13.1] /Users/genri/.gradle/caches/8.10/transforms/41ff1eedab2c6bf0a33a7de9f11c0bc7/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+27        android:name="ru.kemsu.mobile.lab7.reply.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+27-->[androidx.core:core:1.13.1] /Users/genri/.gradle/caches/8.10/transforms/41ff1eedab2c6bf0a33a7de9f11c0bc7/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+28        android:protectionLevel="signature" />
+28-->[androidx.core:core:1.13.1] /Users/genri/.gradle/caches/8.10/transforms/41ff1eedab2c6bf0a33a7de9f11c0bc7/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+29
+30    <uses-permission android:name="ru.kemsu.mobile.lab7.reply.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+30-->[androidx.core:core:1.13.1] /Users/genri/.gradle/caches/8.10/transforms/41ff1eedab2c6bf0a33a7de9f11c0bc7/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+30-->[androidx.core:core:1.13.1] /Users/genri/.gradle/caches/8.10/transforms/41ff1eedab2c6bf0a33a7de9f11c0bc7/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+31
+32    <application
+32-->/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_reply/app/src/main/AndroidManifest.xml:20:5-40:19
+33        android:allowBackup="true"
+33-->/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_reply/app/src/main/AndroidManifest.xml:21:9-35
+34        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+34-->[androidx.core:core:1.13.1] /Users/genri/.gradle/caches/8.10/transforms/41ff1eedab2c6bf0a33a7de9f11c0bc7/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+35        android:dataExtractionRules="@xml/data_extraction_rules"
+35-->/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_reply/app/src/main/AndroidManifest.xml:22:9-65
+36        android:debuggable="true"
+37        android:extractNativeLibs="false"
+38        android:fullBackupContent="@xml/backup_rules"
+38-->/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_reply/app/src/main/AndroidManifest.xml:23:9-54
+39        android:icon="@mipmap/ic_launcher"
+39-->/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_reply/app/src/main/AndroidManifest.xml:24:9-43
+40        android:label="@string/app_name"
+40-->/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_reply/app/src/main/AndroidManifest.xml:25:9-41
+41        android:roundIcon="@mipmap/ic_launcher_round"
+41-->/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_reply/app/src/main/AndroidManifest.xml:26:9-54
+42        android:supportsRtl="true"
+42-->/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_reply/app/src/main/AndroidManifest.xml:27:9-35
+43        android:theme="@style/Theme.Reply" >
+43-->/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_reply/app/src/main/AndroidManifest.xml:28:9-43
+44        <activity
+44-->/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_reply/app/src/main/AndroidManifest.xml:30:9-39:20
+45            android:name="com.example.reply.MainActivity"
+45-->/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_reply/app/src/main/AndroidManifest.xml:31:13-41
+46            android:exported="true"
+46-->/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_reply/app/src/main/AndroidManifest.xml:32:13-36
+47            android:label="@string/app_name"
+47-->/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_reply/app/src/main/AndroidManifest.xml:33:13-45
+48            android:theme="@style/Theme.Reply" >
+48-->/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_reply/app/src/main/AndroidManifest.xml:34:13-47
+49            <intent-filter>
+49-->/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_reply/app/src/main/AndroidManifest.xml:35:13-38:29
+50                <action android:name="android.intent.action.MAIN" />
+50-->/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_reply/app/src/main/AndroidManifest.xml:36:17-69
+50-->/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_reply/app/src/main/AndroidManifest.xml:36:25-66
+51
+52                <category android:name="android.intent.category.LAUNCHER" />
+52-->/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_reply/app/src/main/AndroidManifest.xml:37:17-77
+52-->/Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab7_reply/app/src/main/AndroidManifest.xml:37:27-74
+53            </intent-filter>
+54        </activity>
+55        <activity
+55-->[androidx.compose.ui:ui-tooling-android:1.7.2] /Users/genri/.gradle/caches/8.10/transforms/e72642ecdc65c7ce0bad0cf1f214cf45/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+56            android:name="androidx.compose.ui.tooling.PreviewActivity"
+56-->[androidx.compose.ui:ui-tooling-android:1.7.2] /Users/genri/.gradle/caches/8.10/transforms/e72642ecdc65c7ce0bad0cf1f214cf45/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+57            android:exported="true" />
+57-->[androidx.compose.ui:ui-tooling-android:1.7.2] /Users/genri/.gradle/caches/8.10/transforms/e72642ecdc65c7ce0bad0cf1f214cf45/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+58
+59        <uses-library
+59-->[androidx.window:window:1.0.0] /Users/genri/.gradle/caches/8.10/transforms/8a1dbba9aa8a57c6e0ee8835330566b6/transformed/window-1.0.0/AndroidManifest.xml:25:9-27:40
+60            android:name="androidx.window.extensions"
+60-->[androidx.window:window:1.0.0] /Users/genri/.gradle/caches/8.10/transforms/8a1dbba9aa8a57c6e0ee8835330566b6/transformed/window-1.0.0/AndroidManifest.xml:26:13-54
+61            android:required="false" />
+61-->[androidx.window:window:1.0.0] /Users/genri/.gradle/caches/8.10/transforms/8a1dbba9aa8a57c6e0ee8835330566b6/transformed/window-1.0.0/AndroidManifest.xml:27:13-37
+62        <uses-library
+62-->[androidx.window:window:1.0.0] /Users/genri/.gradle/caches/8.10/transforms/8a1dbba9aa8a57c6e0ee8835330566b6/transformed/window-1.0.0/AndroidManifest.xml:28:9-30:40
+63            android:name="androidx.window.sidecar"
+63-->[androidx.window:window:1.0.0] /Users/genri/.gradle/caches/8.10/transforms/8a1dbba9aa8a57c6e0ee8835330566b6/transformed/window-1.0.0/AndroidManifest.xml:29:13-51
+64            android:required="false" />
+64-->[androidx.window:window:1.0.0] /Users/genri/.gradle/caches/8.10/transforms/8a1dbba9aa8a57c6e0ee8835330566b6/transformed/window-1.0.0/AndroidManifest.xml:30:13-37
+65
+66        <provider
+66-->[androidx.emoji2:emoji2:1.3.0] /Users/genri/.gradle/caches/8.10/transforms/d6d2dc06021a998118a2c7f0319147a3/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+67            android:name="androidx.startup.InitializationProvider"
+67-->[androidx.emoji2:emoji2:1.3.0] /Users/genri/.gradle/caches/8.10/transforms/d6d2dc06021a998118a2c7f0319147a3/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+68            android:authorities="ru.kemsu.mobile.lab7.reply.androidx-startup"
+68-->[androidx.emoji2:emoji2:1.3.0] /Users/genri/.gradle/caches/8.10/transforms/d6d2dc06021a998118a2c7f0319147a3/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+69            android:exported="false" >
+69-->[androidx.emoji2:emoji2:1.3.0] /Users/genri/.gradle/caches/8.10/transforms/d6d2dc06021a998118a2c7f0319147a3/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+70            <meta-data
+70-->[androidx.emoji2:emoji2:1.3.0] /Users/genri/.gradle/caches/8.10/transforms/d6d2dc06021a998118a2c7f0319147a3/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+71                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+71-->[androidx.emoji2:emoji2:1.3.0] /Users/genri/.gradle/caches/8.10/transforms/d6d2dc06021a998118a2c7f0319147a3/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+72                android:value="androidx.startup" />
+72-->[androidx.emoji2:emoji2:1.3.0] /Users/genri/.gradle/caches/8.10/transforms/d6d2dc06021a998118a2c7f0319147a3/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+73            <meta-data
+73-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/genri/.gradle/caches/8.10/transforms/a9c837848d8b96831b931a638a5e2107/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+74                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+74-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/genri/.gradle/caches/8.10/transforms/a9c837848d8b96831b931a638a5e2107/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+75                android:value="androidx.startup" />
+75-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/genri/.gradle/caches/8.10/transforms/a9c837848d8b96831b931a638a5e2107/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+76            <meta-data
+76-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/genri/.gradle/caches/8.10/transforms/a545c124317b5c145b2d9d73b21f51f4/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+77                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+77-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/genri/.gradle/caches/8.10/transforms/a545c124317b5c145b2d9d73b21f51f4/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+78                android:value="androidx.startup" />
+78-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/genri/.gradle/caches/8.10/transforms/a545c124317b5c145b2d9d73b21f51f4/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+79        </provider>
+80
+81        <activity
+81-->[androidx.compose.ui:ui-test-manifest:1.7.2] /Users/genri/.gradle/caches/8.10/transforms/1c130cfe075682377498a9e2330e1ad4/transformed/ui-test-manifest-1.7.2/AndroidManifest.xml:23:9-25:39
+82            android:name="androidx.activity.ComponentActivity"
+82-->[androidx.compose.ui:ui-test-manifest:1.7.2] /Users/genri/.gradle/caches/8.10/transforms/1c130cfe075682377498a9e2330e1ad4/transformed/ui-test-manifest-1.7.2/AndroidManifest.xml:24:13-63
+83            android:exported="true" />
+83-->[androidx.compose.ui:ui-test-manifest:1.7.2] /Users/genri/.gradle/caches/8.10/transforms/1c130cfe075682377498a9e2330e1ad4/transformed/ui-test-manifest-1.7.2/AndroidManifest.xml:25:13-36
+84
+85        <receiver
+85-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/genri/.gradle/caches/8.10/transforms/a545c124317b5c145b2d9d73b21f51f4/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+86            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+86-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/genri/.gradle/caches/8.10/transforms/a545c124317b5c145b2d9d73b21f51f4/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+87            android:directBootAware="false"
+87-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/genri/.gradle/caches/8.10/transforms/a545c124317b5c145b2d9d73b21f51f4/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+88            android:enabled="true"
+88-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/genri/.gradle/caches/8.10/transforms/a545c124317b5c145b2d9d73b21f51f4/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+89            android:exported="true"
+89-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/genri/.gradle/caches/8.10/transforms/a545c124317b5c145b2d9d73b21f51f4/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+90            android:permission="android.permission.DUMP" >
+90-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/genri/.gradle/caches/8.10/transforms/a545c124317b5c145b2d9d73b21f51f4/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+91            <intent-filter>
+91-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/genri/.gradle/caches/8.10/transforms/a545c124317b5c145b2d9d73b21f51f4/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+92                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+92-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/genri/.gradle/caches/8.10/transforms/a545c124317b5c145b2d9d73b21f51f4/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+92-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/genri/.gradle/caches/8.10/transforms/a545c124317b5c145b2d9d73b21f51f4/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+93            </intent-filter>
+94            <intent-filter>
+94-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/genri/.gradle/caches/8.10/transforms/a545c124317b5c145b2d9d73b21f51f4/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+95                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+95-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/genri/.gradle/caches/8.10/transforms/a545c124317b5c145b2d9d73b21f51f4/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+95-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/genri/.gradle/caches/8.10/transforms/a545c124317b5c145b2d9d73b21f51f4/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+96            </intent-filter>
+97            <intent-filter>
+97-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/genri/.gradle/caches/8.10/transforms/a545c124317b5c145b2d9d73b21f51f4/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+98                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+98-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/genri/.gradle/caches/8.10/transforms/a545c124317b5c145b2d9d73b21f51f4/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+98-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/genri/.gradle/caches/8.10/transforms/a545c124317b5c145b2d9d73b21f51f4/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+99            </intent-filter>
+100            <intent-filter>
+100-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/genri/.gradle/caches/8.10/transforms/a545c124317b5c145b2d9d73b21f51f4/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+101                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+101-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/genri/.gradle/caches/8.10/transforms/a545c124317b5c145b2d9d73b21f51f4/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+101-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/genri/.gradle/caches/8.10/transforms/a545c124317b5c145b2d9d73b21f51f4/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+102            </intent-filter>
+103        </receiver>
+104    </application>
+105
+106</manifest>
